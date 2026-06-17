@@ -25,3 +25,14 @@ lib/
 └── widgets/
     └── page_card.dart             # Reusable single page widget
 ```
+
+## File Breakdown
+
+### `main.dart`
+Boots the app with `runApp()` and wraps everything in `MaterialApp`. Points `home` to `PageViewScreen`.
+
+### `screens/page_view_screen.dart`
+The only `StatefulWidget`. Owns the `PageController`, tracks `_currentPage`, and renders the `PageView.builder`, dot indicator, and navigation buttons.
+
+### `widgets/page_card.dart`
+A reusable `StatelessWidget` that draws one page — a colored background with a centered icon and title. Receives its data through constructor parameters.
