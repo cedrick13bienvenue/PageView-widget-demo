@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
+// Reusable widget that renders one full-screen page
 class PageCard extends StatelessWidget {
+  // Data passed in from the parent — color, title, and icon per page
   final Color color;
   final String title;
   final IconData icon;
@@ -15,6 +17,7 @@ class PageCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
+      // Fills the entire viewport with the page's background color
       color: color,
       child: Center(
         child: Column(
