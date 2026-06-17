@@ -15,6 +15,17 @@ Official Flutter documentation:
 - Animated dot indicator that updates as you navigate
 - Prev / Next buttons that auto-disable at the first and last page
 
+## Three Attributes Demonstrated
+
+### 1. `scrollDirection` (default: `Axis.horizontal`)
+Sets the scroll axis of the PageView. Change it to `Axis.vertical` and pages scroll up and down instead of left and right. Use this for vertical story feeds or top-to-bottom onboarding flows.
+
+### 2. `pageSnapping` (default: `true`)
+When `true`, the PageView snaps cleanly to each page when the user releases their finger. Set to `false` for free-scroll behaviour where a page can stop mid-way between two pages. Use `false` for carousel-style layouts that peek at adjacent pages.
+
+### 3. `reverse` (default: `false`)
+When `false`, pages progress left to right in the natural order. Set to `true` and the order reverses — the user swipes right to go forward. Use this for right-to-left language layouts such as Arabic or Hebrew.
+
 ## Project Structure
 
 ```
