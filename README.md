@@ -60,3 +60,13 @@ flutter pub get
 # Run in Chrome
 flutter run -d chrome
 ```
+
+## The 5 Pages
+
+| Page | Color | Icon |
+|---|---|---|
+| Welcome | Red | Waving hand |
+| Explore | Blue | Compass |
+| Create | Green | Brush |
+| Launch | Orange | Rocket |
+| Let's Go! | Purple | Star |
