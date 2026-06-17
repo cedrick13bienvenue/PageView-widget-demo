@@ -48,3 +48,15 @@ A reusable `StatelessWidget` that draws one page — a colored background with a
 | `animateToPage()` | Smoothly animates to a page with a given duration and curve |
 | `dispose()` | Cleans up the `PageController` to prevent memory leaks |
 | `onPressed: null` | Flutter's built-in way to disable and grey out a button |
+
+## How to Run
+
+**Requirements:** Flutter SDK installed
+
+```bash
+# Install dependencies
+flutter pub get
+
+# Run in Chrome
+flutter run -d chrome
+```
