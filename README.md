@@ -70,3 +70,9 @@ flutter run -d chrome
 | Create | Green | Brush |
 | Launch | Orange | Rocket |
 | Let's Go! | Purple | Star |
+
+## Resources
+
+- [PageView class — Flutter API](https://api.flutter.dev/flutter/widgets/PageView-class.html)
+- [Flutter documentation](https://docs.flutter.dev/)
+- [Flutter cookbook](https://docs.flutter.dev/cookbook)
