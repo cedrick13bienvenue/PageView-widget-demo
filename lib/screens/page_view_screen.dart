@@ -9,9 +9,13 @@ class PageViewScreen extends StatefulWidget {
 }
 
 class _PageViewScreenState extends State<PageViewScreen> {
+  // Controls which page is visible and enables programmatic navigation
   final PageController _controller = PageController();
+
+  // Tracks the currently visible page index (0-based)
   int _currentPage = 0;
 
+  // Data for each page — add or remove items here to change page count
   final List<Map<String, dynamic>> _pages = [
     {'color': Colors.redAccent, 'title': 'Welcome', 'icon': Icons.waving_hand},
     {'color': Colors.blueAccent, 'title': 'Explore', 'icon': Icons.explore},
@@ -22,10 +26,12 @@ class _PageViewScreenState extends State<PageViewScreen> {
 
   @override
   void dispose() {
+    // Always dispose the controller to prevent memory leaks
     _controller.dispose();
     super.dispose();
   }
 
+  // Smoothly animates to any page by index
   void _goToPage(int index) {
     _controller.animateToPage(
       index,
@@ -46,10 +52,21 @@ class _PageViewScreenState extends State<PageViewScreen> {
           Expanded(
             child: PageView.builder(
               controller: _controller,
+              // PROPERTY 1 — scrollDirection: sets the scroll axis
+              // default: Axis.horizontal | try: Axis.vertical
+              scrollDirection: Axis.horizontal,
+              // PROPERTY 2 — pageSnapping: snaps to each page on release
+              // default: true | try: false (pages can stop mid-way)
+              pageSnapping: true,
+              // PROPERTY 3 — reverse: reverses the scroll direction
+              // default: false | try: true (swipe right to go forward)
+              reverse: false,
               itemCount: _pages.length,
+              // Fires every time a new page becomes active
               onPageChanged: (index) {
                 setState(() => _currentPage = index);
               },
+              // Builds each page widget on demand using its index
               itemBuilder: (context, index) => PageCard(
                 color: _pages[index]['color'],
                 title: _pages[index]['title'],
@@ -62,6 +79,7 @@ class _PageViewScreenState extends State<PageViewScreen> {
             color: Colors.white,
             child: Column(
               children: [
+                // Dot indicator — each dot animates width based on active page
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: List.generate(
@@ -84,6 +102,7 @@ class _PageViewScreenState extends State<PageViewScreen> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
+                    // onPressed: null disables the button automatically
                     ElevatedButton.icon(
                       onPressed: _currentPage > 0
                           ? () => _goToPage(_currentPage - 1)
