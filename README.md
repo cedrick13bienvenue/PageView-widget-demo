@@ -82,6 +82,18 @@ flutter run -d chrome
 | Launch | Orange | Rocket |
 | Let's Go! | Purple | Star |
 
+## Screenshots
+
+All 5 pages of the demo running in Chrome:
+
+<p>
+  <img src="screenshots/Screenshot 2026-06-17 at 15.46.45.png" width="180" alt="Welcome page"/>
+  <img src="screenshots/Screenshot 2026-06-17 at 15.46.50.png" width="180" alt="Explore page"/>
+  <img src="screenshots/Screenshot 2026-06-17 at 15.46.55.png" width="180" alt="Create page"/>
+  <img src="screenshots/Screenshot 2026-06-17 at 15.47.10.png" width="180" alt="Launch page"/>
+  <img src="screenshots/Screenshot 2026-06-17 at 15.47.14.png" width="180" alt="Let's Go page"/>
+</p>
+
 ## Resources
 
 - [PageView class — Flutter API](https://api.flutter.dev/flutter/widgets/PageView-class.html)
