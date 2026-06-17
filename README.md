@@ -36,3 +36,15 @@ The only `StatefulWidget`. Owns the `PageController`, tracks `_currentPage`, and
 
 ### `widgets/page_card.dart`
 A reusable `StatelessWidget` that draws one page — a colored background with a centered icon and title. Receives its data through constructor parameters.
+
+## Key Concepts
+
+| Concept | What it does |
+|---|---|
+| `PageView.builder` | Builds pages lazily — only renders a page when it appears on screen |
+| `PageController` | Programmatic control over which page is shown |
+| `onPageChanged` | Callback that fires every time the user lands on a new page |
+| `setState()` | Tells Flutter to rebuild the UI when `_currentPage` changes |
+| `animateToPage()` | Smoothly animates to a page with a given duration and curve |
+| `dispose()` | Cleans up the `PageController` to prevent memory leaks |
+| `onPressed: null` | Flutter's built-in way to disable and grey out a button |
