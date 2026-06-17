@@ -14,3 +14,14 @@ Official Flutter documentation:
 - `onPageChanged` callback to track the current page
 - Animated dot indicator that updates as you navigate
 - Prev / Next buttons that auto-disable at the first and last page
+
+## Project Structure
+
+```
+lib/
+├── main.dart                      # App entry point
+├── screens/
+│   └── page_view_screen.dart      # PageView logic and state
+└── widgets/
+    └── page_card.dart             # Reusable single page widget
+```
